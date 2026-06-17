@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jurjen Ladenius — Cloud Engineer · Camaro Driver · Nerd</title>
+  <meta name="description" content="Jurjen Ladenius — senior software engineer & cloud architect from Heemskerk, NL. Azure, homelab, Homey apps, a black-and-blue Camaro, photography, comics and beer. LLAP." />
+  <meta name="author" content="Jurjen Ladenius" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Jurjen Ladenius" />
+  <meta property="og:description" content="Cloud engineer · Camaro driver · homelab operator · photographer · Trekkie. LLAP." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="images/hero-camaro-bw.jpg" />
+
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="apple-touch-icon" href="favicon.svg" />
+  <meta name="theme-color" content="#0a0c10" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- ===== NAV ===== -->
+  <header class="nav" id="nav">
+    <a href="#top" class="nav__brand">
+      <span class="nav__logo">JL</span>
+      <span class="nav__name">Jurjen Ladenius</span>
+    </a>
+    <nav class="nav__links" id="navLinks">
+      <a href="#about">About</a>
+      <a href="#work">Work</a>
+      <a href="#homelab">Homelab</a>
+      <a href="#camaro">Camaro</a>
+      <a href="#photography">Photography</a>
+      <a href="#charity">Charity</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="nav__toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="top">
+    <div class="hero__bg" style="background-image:url('images/hero-camaro-bw.jpg')"></div>
+    <div class="hero__scrim"></div>
+    <div class="hero__inner">
+      <p class="hero__kicker">// Heemskerk, Netherlands &middot; 52.50&deg;N 4.67&deg;E</p>
+      <h1 class="hero__title">Jurjen <span>Ladenius</span></h1>
+      <p class="hero__role" id="typewriter"><span id="typeText"></span><span class="cursor">_</span></p>
+      <p class="hero__bio">"Nerd, Camaro driver, programmer, cloud architect, husband, comic collector and beer lover. <strong>LLAP!</strong>"</p>
+      <div class="hero__cta">
+        <a href="#work" class="btn btn--primary">See what I build</a>
+        <a href="#contact" class="btn btn--ghost">Get in touch</a>
+      </div>
+    </div>
+    <a href="#about" class="hero__scroll" aria-label="Scroll down">
+      <span></span>
+    </a>
+  </section>
+
+  <main>
+    <!-- ===== ABOUT ===== -->
+    <section class="section" id="about">
+      <div class="section__head reveal">
+        <span class="section__index">01</span>
+        <h2 class="section__title">Who am I</h2>
+      </div>
+      <div class="about">
+        <div class="about__text reveal">
+          <p>Born in <strong>Leeuwarden</strong>, living in <strong>Heemskerk</strong> with my wife <strong>Ilonka</strong> (married since 2005). I studied Computer Science at the Hogeschool van Amsterdam.</p>
+          <p>By day a <strong>senior software engineer &amp; cloud architect</strong>. By night a homelab operator, Homey app developer, 3D-printing tinkerer, comic collector, photographer and — whenever the weather permits — the guy behind the wheel of a black-and-blue 2010 Chevrolet Camaro&nbsp;2SS.</p>
+          <p>The <strong>LLAP</strong> that closes my bio — <em>Live Long and Prosper</em> — is a quiet nod to a lifelong Star Trek fandom that started, like many Dutch nerds of my generation, in front of a Philips MSX computer.</p>
+          <ul class="about__facts">
+            <li><span>Role</span>Senior Developer / Cloud Engineer</li>
+            <li><span>Company</span>Effectory, Amsterdam</li>
+            <li><span>Team</span>Platform — DevOps, Auth &amp; Authz</li>
+            <li><span>Cats</span>Ziggy &amp; Ziva (Maine Coons)</li>
+          </ul>
+        </div>
+        <div class="about__media reveal">
+          <img src="images/jurjen-portrait.jpg" alt="Jurjen Ladenius" loading="lazy" />
+          <div class="about__badge">LLAP <span>🖖</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== WORK / SKILLS ===== -->
+    <section class="section section--alt" id="work">
+      <div class="section__head reveal">
+        <span class="section__index">02</span>
+        <h2 class="section__title">Work &amp; stack</h2>
+      </div>
+      <p class="section__lede reveal">I sit in <strong>Team Platform</strong> at <a href="https://www.effectory.com" target="_blank" rel="noopener">Effectory</a> — Europe's largest employee-feedback platform, serving 1,200+ organisations across 110 countries. My day-to-day spans cloud infrastructure, identity, and the internal platforms that keep engineering teams moving. I also own the technical side of Effectory's <strong>ISO&nbsp;27001</strong> &amp; <strong>SOC&nbsp;2</strong> compliance — including the BC/DR whitepaper.</p>
+
+      <div class="skills reveal">
+        <div class="skills__group">
+          <h3>Cloud &amp; Azure</h3>
+          <ul class="chips">
+            <li>Azure</li><li>Bicep / IaC</li><li>AKS</li><li>App Service</li><li>Functions</li><li>Front Door</li><li>App Gateway</li><li>Service Bus</li><li>Event Grid</li><li>Cosmos DB</li><li>Azure SQL</li><li>Key Vault</li>
+          </ul>
+        </div>
+        <div class="skills__group">
+          <h3>Identity &amp; DevOps</h3>
+          <ul class="chips">
+            <li>Entra ID</li><li>RBAC</li><li>Azure Policy</li><li>Azure DevOps</li><li>Pipelines</li><li>CI/CD</li><li>YAML</li><li>Defender for Cloud</li><li>ISO 27001</li><li>SOC 2</li>
+          </ul>
+        </div>
+        <div class="skills__group">
+          <h3>Languages &amp; tooling</h3>
+          <ul class="chips">
+            <li>C# / .NET</li><li>ASP.NET Core</li><li>Node.js</li><li>Python</li><li>PowerShell</li><li>SQL</li><li>Docker</li><li>KQL</li><li>Git</li>
+          </ul>
+        </div>
+        <div class="skills__group">
+          <h3>Make &amp; create</h3>
+          <ul class="chips">
+            <li>Lightroom</li><li>Photoshop</li><li>Luminar</li><li>Topaz</li><li>Fusion 360</li><li>Bambu Lab</li><li>Midjourney</li>
+          </ul>
+        </div>
+      </div>
+
+      <h3 class="subhead reveal">Homey apps I publish</h3>
+      <p class="section__lede reveal">Five open-source apps on the <a href="https://homey.app/en-us/apps/author/6748e792ac521ccc15ee9812/page/0/" target="_blank" rel="noopener">Homey</a> smart-home platform — each one bridging my homelab stack into home automation.</p>
+      <div class="cards reveal">
+        <article class="card"><h4>Tautulli</h4><p>Triggers flows on Plex playback — start, stop, pause, resume.</p></article>
+        <article class="card"><h4>Arr Video Suite</h4><p>Sonarr + Radarr status and download-queue management.</p></article>
+        <article class="card"><h4>homey-sabnzbd</h4><p>Control the SABnzbd usenet downloader from Homey flows.</p></article>
+        <article class="card"><h4>homey-komga</h4><p>Connects the Komga comic server to Homey.</p></article>
+        <article class="card"><h4>homey-immich</h4><p>Brings the Immich photo library into automation flows.</p></article>
+      </div>
+    </section>
+
+    <!-- ===== HOMELAB ===== -->
+    <section class="section" id="homelab">
+      <div class="section__head reveal">
+        <span class="section__index">03</span>
+        <h2 class="section__title">The homelab</h2>
+      </div>
+      <p class="section__lede reveal">A <strong>Proxmox</strong>-based homelab hosting a fully self-managed media &amp; automation stack. Every service under my own control — nothing farmed out to a cloud subscription if I can avoid it. The Synology sits behind everything as pure storage.</p>
+      <div class="stack reveal">
+        <a class="stack__item" href="https://www.proxmox.com" target="_blank" rel="noopener"><span class="stack__icon" style="--i:url(../images/icons/proxmox.svg)"></span><span class="stack__meta"><strong>Proxmox</strong><span>Hypervisor</span></span></a>
+        <a class="stack__item" href="https://www.synology.com" target="_blank" rel="noopener"><span class="stack__icon" style="--i:url(../images/icons/synology.svg)"></span><span class="stack__meta"><strong>Synology NAS</strong><span>Pure storage</span></span></a>
+        <a class="stack__item" href="https://nginxproxymanager.com" target="_blank" rel="noopener"><span class="stack__icon" style="--i:url(../images/icons/nginx.svg)"></span><span class="stack__meta"><strong>Nginx Proxy Mgr</strong><span>Reverse proxy</span></span></a>
+        <a class="stack__item" href="https://about.gitea.com" target="_blank" rel="noopener"><span class="stack__icon" style="--i:url(../images/icons/gitea.svg)"></span><span class="stack__meta"><strong>Gitea</strong><span>Git server</span></span></a>
+        <a class="stack__item" href="https://www.plex.tv" target="_blank" rel="noopener"><span class="stack__icon" style="--i:url(../images/icons/plex.svg)"></span><span class="stack__meta"><strong>Plex</strong><span>Media server</span></span></a>
+        <a class="stack__item" href="https://tautulli.com" target="_blank" rel="noopener"><span class="stack__icon" style="--i:url(../images/icons/tautulli.svg)"></span><span class="stack__meta"><strong>Tautulli</strong><span>Plex monitoring</span></span></a>
+        <a class="stack__item" href="https://sonarr.tv" target="_blank" rel="noopener"><span class="stack__icon" style="--i:url(../images/icons/sonarr.svg)"></span><span class="stack__meta"><strong>Sonarr</strong><span>TV management</span></span></a>
+        <a class="stack__item" href="https://radarr.video" target="_blank" rel="noopener"><span class="stack__icon" style="--i:url(../images/icons/radarr.svg)"></span><span class="stack__meta"><strong>Radarr</strong><span>Movie management</span></span></a>
+        <a class="stack__item" href="https://seerr.dev" target="_blank" rel="noopener"><span class="stack__icon" style="--i:url(../images/icons/seerr.svg)"></span><span class="stack__meta"><strong>Seerr</strong><span>Media requests</span></span></a>
+        <a class="stack__item" href="https://immich.app" target="_blank" rel="noopener"><span class="stack__icon" style="--i:url(../images/icons/immich.svg)"></span><span class="stack__meta"><strong>Immich</strong><span>Photo library</span></span></a>
+        <a class="stack__item" href="https://komga.org" target="_blank" rel="noopener"><span class="stack__icon" style="--i:url(../images/icons/komga.svg)"></span><span class="stack__meta"><strong>Komga</strong><span>Comic server</span></span></a>
+        <a class="stack__item" href="https://www.home-assistant.io" target="_blank" rel="noopener"><span class="stack__icon" style="--i:url(../images/icons/homeassistant.svg)"></span><span class="stack__meta"><strong>Home Assistant</strong><span>Automation</span></span></a>
+        <a class="stack__item" href="https://homey.app" target="_blank" rel="noopener"><span class="stack__icon" style="--i:url(../images/icons/homey.svg)"></span><span class="stack__meta"><strong>Homey Pro</strong><span>Smart-home hub</span></span></a>
+        <div class="stack__item"><span class="stack__icon" style="--i:url(../images/icons/claude.svg)"></span><span class="stack__meta"><strong><a href="https://claude.ai" target="_blank" rel="noopener">Claude</a> · <a href="https://nousresearch.com" target="_blank" rel="noopener">Hermes</a></strong><span>Cloud + local LLMs</span></span></div>
+      </div>
+    </section>
+
+    <!-- ===== CAMARO ===== -->
+    <section class="section section--camaro" id="camaro">
+      <div class="section__head reveal">
+        <span class="section__index">04</span>
+        <h2 class="section__title">Black 'n Blue</h2>
+      </div>
+      <div class="camaro reveal">
+        <div class="camaro__media">
+          <img src="images/camaro.jpg" alt="The black-and-blue Camaro 2SS with glowing blue halo headlights in a dark forest" loading="lazy" />
+        </div>
+        <div class="camaro__text">
+          <p class="camaro__lead">The crown jewel of the garage: a <strong>2010 Chevrolet Camaro 2SS</strong>, wearing a signature black-and-blue livery that named the car, the Instagram account, and its own website.</p>
+          <ul class="camaro__list">
+            <li>Carbon-fibre aftermarket parts via Carbon Addons</li>
+            <li>Pro photography by Elìn De Wilde — light painting, drone, detail</li>
+            <li>Doubles as a vehicle for good — charity drives for ill children</li>
+          </ul>
+          <div class="camaro__links">
+            <a href="https://www.blacknblue2ss.com" target="_blank" rel="noopener" class="btn btn--primary">blacknblue2ss.com</a>
+            <a href="https://www.instagram.com/black_n_blue_2ss/" target="_blank" rel="noopener" class="btn btn--ghost">@black_n_blue_2ss</a>
+          </div>
+        </div>
+      </div>
+      <div class="camaro__stat reveal">
+        <div><strong>2SS</strong><span>trim</span></div>
+        <div><strong>6.2L</strong><span>V8 LS3</span></div>
+        <div><strong>2010</strong><span>model year</span></div>
+      </div>
+    </section>
+
+    <!-- ===== PHOTOGRAPHY ===== -->
+    <section class="section section--alt" id="photography">
+      <div class="section__head reveal">
+        <span class="section__index">05</span>
+        <h2 class="section__title">Through the lens</h2>
+      </div>
+      <p class="section__lede reveal">Shot on a <strong>Sony A7III</strong> — cars, cityscapes, airshows and landscapes. Post-processed across Lightroom, Photoshop, Luminar and Topaz. More on Instagram <a href="https://www.instagram.com/jurjen.ladenius/" target="_blank" rel="noopener">@jurjen.ladenius</a>.</p>
+      <div class="gallery reveal" id="gallery">
+        <figure class="gallery__item" data-cap="Jamnik church under the Karavanke — Slovenia">
+          <img src="images/gallery/church-mountains.jpg" alt="Church on a hill with mountains behind, Slovenia" loading="lazy" />
+        </figure>
+        <figure class="gallery__item" data-cap="Damrak by night — Amsterdam">
+          <img src="images/gallery/amsterdam-canal.webp" alt="Amsterdam canal houses lit up at night" loading="lazy" />
+        </figure>
+        <figure class="gallery__item" data-cap="Aerobatics — smoke on">
+          <img src="images/gallery/aerobatic-plane.jpg" alt="Red aerobatic plane trailing smoke against blue sky" loading="lazy" />
+        </figure>
+        <figure class="gallery__item" data-cap="BAE Hawk on the roll">
+          <img src="images/gallery/hawk-jet.jpg" alt="Hawk jet taking off at an airshow" loading="lazy" />
+        </figure>
+        <figure class="gallery__item" data-cap="Lotus Elise from above">
+          <img src="images/gallery/lotus.jpg" alt="British racing green Lotus shot from above" loading="lazy" />
+        </figure>
+        <figure class="gallery__item" data-cap="Paalhoofden at dusk — Dutch coast">
+          <img src="images/gallery/petten-poles.webp" alt="Wooden poles in the sea at sunset" loading="lazy" />
+        </figure>
+        <figure class="gallery__item" data-cap="Blue hour in the village">
+          <img src="images/gallery/village-dusk.webp" alt="Old village street at dusk" loading="lazy" />
+        </figure>
+        <figure class="gallery__item" data-cap="Fireworks over the torii — EPCOT, Walt Disney World">
+          <img src="images/gallery/epcot-fireworks.jpg" alt="Fireworks bursting over the Japanese torii gate at EPCOT" loading="lazy" />
+        </figure>
+        <figure class="gallery__item" data-cap="Spaceship Earth &amp; the monorail — EPCOT">
+          <img src="images/gallery/epcot-monorail.jpg" alt="EPCOT Spaceship Earth geosphere with the teal monorail passing in front" loading="lazy" />
+        </figure>
+        <figure class="gallery__item" data-cap="Rocket Garden at sunset — Kennedy Space Center">
+          <img src="images/gallery/ksc-rockets.jpg" alt="Silhouettes of rockets at sunset in the Kennedy Space Center Rocket Garden" loading="lazy" />
+        </figure>
+        <figure class="gallery__item" data-cap="The Dragon of Ljubljana — Zmajski most, Slovenia">
+          <img src="images/gallery/dragon-ljubljana.jpg" alt="Green bronze dragon statue against a blue sky on the Dragon Bridge in Ljubljana" loading="lazy" />
+        </figure>
+      </div>
+    </section>
+
+    <!-- ===== CHARITY ===== -->
+    <section class="section section--charity" id="charity">
+      <div class="section__head reveal">
+        <span class="section__index">06</span>
+        <h2 class="section__title">Driving for a smile</h2>
+      </div>
+      <div class="charity reveal">
+        <div class="charity__media">
+          <img src="images/jurjen-ilonka-camaro.jpg" alt="Jurjen and Ilonka with the Camaro during the fundraiser rally" loading="lazy" />
+        </div>
+        <div class="charity__text">
+          <p>For <strong>ten years</strong>, Ilonka and I have driven the Camaro in the annual fundraiser rally for <a href="https://www.dagmeteenlach.nl" target="_blank" rel="noopener">Stichting Dag met een Lach</a> — a Dutch foundation creating special experiences for children with serious and life-threatening illnesses.</p>
+          <p>We give children the chance to ride in the Camaro, consistently beat our fundraising targets (<strong>152% of goal</strong> in 2026), and build &amp; maintain the fundraiser website ourselves. The 2026 rally — the 10th edition — runs to Traben-Trarbach on the Moselle.</p>
+          <p>I also volunteer with <a href="https://www.opkikker.nl" target="_blank" rel="noopener">Stichting Opkikker</a>, bringing the car to <em>Opkikker days</em> for seriously ill children and their families. The Camaro has a way of making people smile, whatever they're going through.</p>
+          <a href="https://www.dagmeteenlach.nl/fundraiser/equipes-2026/jurjen-ilonka-ladenius" target="_blank" rel="noopener" class="btn btn--primary">Our fundraiser page</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== INTERESTS STRIP ===== -->
+    <section class="section" id="interests">
+      <div class="section__head reveal">
+        <span class="section__index">07</span>
+        <h2 class="section__title">Off the clock</h2>
+      </div>
+      <div class="interests reveal">
+        <div class="interest"><h4>Comics</h4><p><strong>962</strong> physical issues catalogued — from <em>Suske en Wiske</em> to <em>Lady Mechanika</em> — plus a digital library on self-hosted Komga.</p></div>
+        <div class="interest"><h4>Beer</h4><p><strong>945</strong> unique beers on Untappd. Favourite: Westvleteren 12. "I Believe in IPA!"</p></div>
+        <div class="interest"><h4>Gaming</h4><p>PC, PS5 &amp; Steam Deck. 964 games, 18-year Steam member. Starfield, No Man's Sky.</p></div>
+        <div class="interest"><h4>3D printing</h4><p>Designed in Fusion, printed on Bambu Lab. Published an MSX lightbox on MakerWorld.</p></div>
+        <div class="interest"><h4>Retro / MSX</h4><p>Grew up on an MSX 1; still own a Philips MSX 2 NMS8250. Where it all started.</p></div>
+        <div class="interest"><h4>Music</h4><p>Gothic rock &amp; dark/symphonic metal — Tiamat, Paradise Lost, Epica, Kamelot.</p></div>
+        <div class="interest"><h4>LEGO</h4><p>Star Wars, Battlestar Galactica &amp; Star Trek. In any conflict, the answer is Star Trek.</p></div>
+        <div class="interest"><h4>Star Trek</h4><p>Committed Trekkie. LLAP closes every bio for a reason. 🖖</p></div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="section section--alt" id="contact">
+      <div class="section__head reveal">
+        <span class="section__index">08</span>
+        <h2 class="section__title">Find me</h2>
+      </div>
+      <p class="section__lede reveal">Drop a line at <a href="mailto:jurjen@ladenius.net">jurjen@ladenius.net</a> — or pick a platform.</p>
+      <div class="links reveal">
+        <a href="https://github.com/jurjen74" target="_blank" rel="noopener" class="link"><span class="link__icon" style="--i:url(../images/icons/github.svg)"></span><span class="link__meta"><strong>GitHub</strong><span>jurjen74</span></span></a>
+        <a href="https://nl.linkedin.com/in/jurjenladenius" target="_blank" rel="noopener" class="link"><span class="link__icon" style="--i:url(../images/icons/linkedin.svg)"></span><span class="link__meta"><strong>LinkedIn</strong><span>jurjenladenius</span></span></a>
+        <a href="https://www.instagram.com/jurjen.ladenius/" target="_blank" rel="noopener" class="link"><span class="link__icon" style="--i:url(../images/icons/instagram.svg)"></span><span class="link__meta"><strong>Instagram</strong><span>@jurjen.ladenius</span></span></a>
+        <a href="https://www.blacknblue2ss.com" target="_blank" rel="noopener" class="link"><span class="link__icon" style="--i:url(../images/icons/camaro.svg)"></span><span class="link__meta"><strong>Camaro site</strong><span>blacknblue2ss.com</span></span></a>
+        <a href="https://untappd.com/user/jurjen74" target="_blank" rel="noopener" class="link"><span class="link__icon" style="--i:url(../images/icons/untappd.svg)"></span><span class="link__meta"><strong>Untappd</strong><span>jurjen74</span></span></a>
+        <a href="https://makerworld.com/en/@jurjen74" target="_blank" rel="noopener" class="link"><span class="link__icon" style="--i:url(../images/icons/makerworld.svg)"></span><span class="link__meta"><strong>MakerWorld</strong><span>jurjen74</span></span></a>
+        <a href="https://steamcommunity.com/id/jurjen74/" target="_blank" rel="noopener" class="link"><span class="link__icon" style="--i:url(../images/icons/steam.svg)"></span><span class="link__meta"><strong>Steam</strong><span>jurjen74</span></span></a>
+        <a href="https://homey.app/en-us/apps/author/6748e792ac521ccc15ee9812/page/0/" target="_blank" rel="noopener" class="link"><span class="link__icon" style="--i:url(../images/icons/homey.svg)"></span><span class="link__meta"><strong>Homey apps</strong><span>Author profile</span></span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer__sig">JL</p>
+    <p>&copy; <span id="year"></span> Jurjen Ladenius — Heemskerk, NL. Built by hand, hosted at home.</p>
+    <p class="footer__llap">Live Long and Prosper 🖖</p>
+  </footer>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox__close" id="lbClose" aria-label="Close">&times;</button>
+    <button class="lightbox__nav lightbox__nav--prev" id="lbPrev" aria-label="Previous">&#8249;</button>
+    <figure class="lightbox__fig">
+      <img id="lbImg" src="" alt="" />
+      <figcaption id="lbCap"></figcaption>
+    </figure>
+    <button class="lightbox__nav lightbox__nav--next" id="lbNext" aria-label="Next">&#8250;</button>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
