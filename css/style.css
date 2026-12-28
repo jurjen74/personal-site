@@ -275,6 +275,7 @@ strong { color: #fff; font-weight: 650; }
   box-shadow: 0 24px 60px -24px rgba(0,0,0,.7), 0 0 60px -30px var(--glow); transition: transform .3s, border-color .3s; }
 .project__media:hover { transform: translateY(-4px); border-color: var(--accent); }
 .project__media img { width: 100%; display: block; }
+.project__media img.project__pixel { height: auto; image-rendering: pixelated; }
 .project__lead { font-size: 1.08rem; color: var(--muted); margin-bottom: 16px; }
 .project__lead strong { color: var(--text); }
 .project__list { list-style: none; margin-bottom: 24px; }
